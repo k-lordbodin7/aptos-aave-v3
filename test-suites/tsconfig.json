@@ -9,6 +9,8 @@
     "moduleResolution": "node",
     "allowSyntheticDefaultImports": true,
     "jsx": "preserve",
+    "strict": true,
+    "noEmit": true,
     "allowJs": true,
     "importHelpers": true,
     "alwaysStrict": true,
@@ -25,13 +27,8 @@
     "downlevelIteration": true,
     "esModuleInterop": true,
     "outDir": "dist",
-    "types": [
-      "node",
-      "jest"
-    ],
-    "typeRoots": [
-      "node_modules/@types"
-    ],
+    "types": ["node", "jest"],
+    "typeRoots": ["node_modules/@types"],
     "lib": [
       "es7",
       "es6",
@@ -59,9 +56,7 @@
     "esnext",
     "esnext.asynciterable"
   ],
-  "files": [
-    "./node_modules/@types/node/index.d.ts"
-  ],
+  "files": ["./node_modules/@types/node/index.d.ts"],
   "include": [
     "./clients/**/*.ts",
     "./configs/**/*.ts",
